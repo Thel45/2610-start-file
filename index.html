@@ -8,7 +8,7 @@
 
   <!-- STYLESHEETS -->
   <link rel="stylesheet" href="styles/styles.min.css">
-
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 
   <!-- GOOGLE FONT -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,6 +36,8 @@
   <!-- SCRIPTS -->
   <script src="scripts/year.js" defer></script>
   <script src="scripts/navigation.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="scripts/swiper.js" defer></script>
 
 </head>
 
@@ -54,6 +56,46 @@
   </nav>
   <main>
 <h1>Concept Page (h1)</h1>
+
+<!-- Slider main container -->
+<div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">
+     <picture>
+      <source media="(min-width: 450px)" srcset="sliders/slider1-large.webp">
+      <img src="sliders/slider1-small.webp" alt="Salem Fall" loading="lazy">
+     </picture>
+    </div>
+
+    <div class="swiper-slide">
+     <picture>
+      <source media="(min-width: 450px)" srcset="sliders/slider2-large.webp">
+      <img src="sliders/slider2-small.webp" alt="Salem Fall" loading="lazy">
+     </picture>
+    </div>
+
+    <div class="swiper-slide">
+     <picture>
+      <source media="(min-width: 450px)" srcset="sliders/slider3-large.webp">
+      <img src="sliders/slider3-small.webp" alt="Salem Fall" loading="lazy">
+     </picture>
+    </div>
+
+    <div class="swiper-slide">
+     <picture>
+      <source media="(min-width: 450px)" srcset="sliders/slider4-large.webp">
+      <img src="sliders/slider4-small.webp" alt="Salem Fall" loading="lazy">
+     </picture>
+    </div>
+
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  
+</div>
 <h2>Sub Heading (h2)</h2>
 <p>This is a simple paragraph for demonstration purposes.</p>
 <h3>Sub Sub Heading (h3)</h3>

@@ -528,3 +528,7 @@ footer a {
     box-shadow: 1px 1px 6px #D0D5D9;
   }
 }
+.swiper-slide img {
+  width: 100%;
+  height: auto;
+}
